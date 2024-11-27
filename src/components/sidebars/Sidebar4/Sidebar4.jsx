@@ -4,11 +4,11 @@ import "./Sidebar4.css";
 
 const navItems = [
   "home",
-  "settings",
   "dashboard",
   "mail",
   "cloud",
   "workspaces",
+  "settings",
 ];
 
 export const Sidebar4 = () => {
