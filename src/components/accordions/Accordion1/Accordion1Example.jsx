@@ -8,35 +8,30 @@ import image5 from "./5.jpg";
 const coolImages = [
   {
     header: "Canada",
-    image: image2,
-    text: `Image description`,
-  },
-
-  {
-    header: "New Zealand",
     image: image1,
     text: `Image description`,
   },
 
   {
+    header: "New Zealand",
+    image: image2,
+    text: `Image description`,
+  },
+  {
     header: "Indonesia",
-    image: image4,
+    image: image3,
     text: `Image description`,
   },
   {
     header: "South Africa",
-    image: image5,
+    image: image2,
     text: `Image description`,
   },
   {
     header: "Spain",
-    image: image3,
+    image: image5,
     text: `Image description`,
   },
 ];
 
-export const Accordion1Example = () => (
-  <section className="page">
-    <Accordion1 items={coolImages} />
-  </section>
-);
+export const Accordion1Example = () => <Accordion1 items={coolImages} />;
